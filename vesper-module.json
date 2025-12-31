@@ -1,0 +1,32 @@
+{
+  "name": "Nuclei Template Engine",
+  "version": "1.0.0",
+  "description": "Nuclei vulnerability scanner with template management and scan profiles",
+  "author": "Crystal Gutierrez",
+  "category": "scanner",
+  "email": "cgutierrez1145@gmail.com",
+  "website": "",
+  "repository": "https://github.com/cgutierrez1145/nuclei-engine",
+  "license": "MIT",
+  "keywords": [
+    "scanner",
+    "nuclei",
+    "templates",
+    "vulnerability",
+    "automation",
+    "cve",
+    "security"
+  ],
+  "main_file": "main.py",
+  "plugin_class": "NucleiEnginePlugin",
+  "vesper_version": ">=1.0.0",
+  "dependencies": [],
+  "python_requires": ">=3.9",
+  "pip_dependencies": [],
+  "verification": "unverified",
+  "signature": "",
+  "checksum": "",
+  "downloads": 0,
+  "stars": 0,
+  "last_updated": ""
+}
